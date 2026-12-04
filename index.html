@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Explorer & Favorites Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content">
+      <h1>Resource Directory</h1>
+      <div class="fav-badge" aria-live="polite">
+        ★ Favorites: <span id="fav-counter">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Status / Error / Loading Banner -->
+    <div id="status-banner" class="status-banner" role="status"></div>
+
+    <!-- Saved Favorites Section -->
+    <section class="dashboard-section" aria-labelledby="fav-heading">
+      <h2 id="fav-heading">Saved Favorites</h2>
+      <div id="favorites-grid" class="card-grid"></div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- API Results Section -->
+    <section class="dashboard-section" aria-labelledby="results-heading">
+      <div class="section-header">
+        <h2 id="results-heading">API Directory Results</h2>
+        <button id="reload-btn" class="btn btn-secondary" type="button">Refresh API</button>
+      </div>
+      <div id="results-grid" class="card-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
